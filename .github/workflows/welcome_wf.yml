@@ -7,3 +7,13 @@ jobs:
     steps:
       - name: Step 01
         run: echo "This is Step 01"
+      - name: Step 02
+        run: |
+          echo "${{github.repository}}"
+          echo "${{github.ref_name}}"
+          echo "${{git.sha}}"
+          echo "${{github.actor}}"
+          echo "${{github}}"
+          echo "${{github_event_name}}"
+          echo "${{runner.os}}"
+          echo "${{runner.arch}}"
