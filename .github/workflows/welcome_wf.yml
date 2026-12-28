@@ -1,0 +1,9 @@
+name: seg2_wf_28_dec_2026
+on:
+  workflow_dispatch:
+jobs:
+  job01:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Step 01
+        run: echo "This is Step 01"
