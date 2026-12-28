@@ -11,7 +11,7 @@ jobs:
         run: |
           echo "${{github.repository}}"
           echo "${{github.ref_name}}"
-          echo "${{git.sha}}"
+          echo "${{github.sha}}"
           echo "${{github.actor}}"
           echo "${{github}}"
           echo "${{github_event_name}}"
